@@ -1,8 +1,8 @@
 import { Link } from "react-router-dom";
 import { useState } from "react";
 
-import PDFUploader from "../components/Upload/PDFUploader";
-import Flipbook from "../components/Flipbook/Flipbook";
+import PDFUploader from "../Components/Upload/PDFUploader";
+import Flipbook from "../Components/Flipbook/Flipbook";
 
 import { supabase } from "../Library/supabase";
 
