@@ -17,7 +17,7 @@ function App() {
 
         
 
-        <Route index path="/login" element={<Login />} />
+        <Route path="/login" element={<Login />} />
 
         <Route
           path="/register"
