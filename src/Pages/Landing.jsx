@@ -20,7 +20,7 @@ function Landing() {
             </a>
 
             <Link
-            to="/create"
+            to="/login"
             className="nav-create-button"
             >
             Create Flipbook
@@ -49,7 +49,7 @@ function Landing() {
 
           <div className="hero-actions">
            <Link
-                to="/create"
+                to="/login"
                 className="primary-button"
                 >
                 Create a Flipbook
