@@ -1,0 +1,98 @@
+.public-flipbook {
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.public-header {
+  height: 60px;
+  flex-shrink: 0;
+
+  padding: 0 25px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: rgba(255, 255, 255, 0.95);
+
+  border-bottom: 1px solid #ddd;
+}
+
+.public-title {
+  font-size: 16px;
+  font-weight: 700;
+
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.public-brand {
+  font-size: 12px;
+  font-weight: 700;
+
+  color: #888;
+}
+
+.public-content {
+  flex: 1;
+  min-height: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 30px;
+
+  overflow: auto;
+}
+
+.public-loading {
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #777;
+}
+
+.public-error {
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+}
+
+.public-error-icon {
+  font-size: 60px;
+  margin-bottom: 15px;
+}
+
+.public-error h1 {
+  margin: 0;
+}
+
+.public-error p {
+  color: #777;
+}
+
+@media (max-width: 600px) {
+  .public-header {
+    padding: 0 15px;
+  }
+
+  .public-brand {
+    display: none;
+  }
+
+  .public-content {
+    padding: 15px;
+  }
+}

@@ -1,0 +1,68 @@
+.flipbook-viewer-page {
+  min-height: 100vh;
+  background: #f5f5f5;
+}
+
+.flipbook-viewer-header {
+  height: 70px;
+
+  padding: 0 30px;
+
+  display: flex;
+  align-items: center;
+  gap: 25px;
+
+  background: white;
+
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.flipbook-viewer-header h1 {
+  margin: 0;
+
+  font-size: 18px;
+
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.back-button {
+  color: #171717;
+
+  text-decoration: none;
+
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.flipbook-viewer-content {
+  min-height: calc(100vh - 70px);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 40px;
+}
+
+.flipbook-viewer-loading,
+.flipbook-viewer-error {
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+}
+
+.flipbook-viewer-error p {
+  color: #777;
+}
+
+.flipbook-viewer-error a {
+  color: #171717;
+  font-weight: 700;
+}

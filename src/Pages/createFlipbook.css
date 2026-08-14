@@ -1,0 +1,152 @@
+.create-page {
+  min-height: 100vh;
+  background: #f7f7f7;
+}
+
+.creator-header {
+  height: 70px;
+  padding: 0 6%;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #e5e5e5;
+  background: white;
+}
+
+.creator-logo {
+  text-decoration: none;
+  color: #171717;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.create-content {
+  min-height: calc(100vh - 70px);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding: 90px 20px;
+}
+
+.create-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.create-heading span {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #777;
+}
+
+.create-heading h1 {
+  margin: 15px 0;
+  font-size: clamp(42px, 6vw, 68px);
+  line-height: 1;
+  letter-spacing: -3px;
+}
+
+.create-heading p {
+  margin: 0;
+  color: #666;
+  font-size: 17px;
+}
+
+.create-form {
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.create-form label {
+  font-size: 14px;
+  font-weight: 700;
+  color: #333;
+}
+
+.create-form input {
+  width: 100%;
+  padding: 15px 16px;
+  border: 1px solid #d8d8d8;
+  border-radius: 10px;
+  background: white;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.create-form input:focus {
+  border-color: #171717;
+}
+
+.selected-file-preview {
+  margin-top: 12px;
+  padding: 15px;
+  border: 1px solid #e2e2e2;
+  border-radius: 10px;
+  background: white;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.selected-file-preview > span {
+  font-size: 25px;
+}
+
+.selected-file-preview div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.selected-file-preview strong {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.selected-file-preview small {
+  color: #888;
+}
+
+.create-button {
+  margin-top: 10px;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  background: #171717;
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.create-button:hover:not(:disabled) {
+  background: #333;
+}
+
+.create-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.change-file-button {
+  padding: 10px;
+  border: none;
+  background: transparent;
+  color: #666;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.change-file-button:hover:not(:disabled) {
+  color: #111;
+}
